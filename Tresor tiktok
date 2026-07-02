@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boost TikTok</title>
+</head>
+<body>
+
+    <header>
+        <h1>Boost TikTok</h1>
+        <p>Échangez des likes, vues et abonnements gratuitement.</p>
+    </header>
+
+    <nav>
+        <a href="#">Accueil</a> |
+        <a href="#">Connexion</a> |
+        <a href="#">Inscription</a> |
+        <a href="#">Tableau de bord</a>
+    </nav>
+
+    <main>
+        <h2>Bienvenue</h2>
+        <p>Gagnez des points en interagissant avec les vidéos des autres utilisateurs.</p>
+
+        <h3>Publier une vidéo</h3>
+        <form>
+            <input type="url" placeholder="Lien TikTok" required>
+            <button type="submit">Ajouter</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Boost TikTok</p>
+    </footer>
+
+</body>
+</html>
